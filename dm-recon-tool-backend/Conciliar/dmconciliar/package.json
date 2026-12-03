@@ -1,0 +1,34 @@
+{
+    "name": "file-reconciliation-server",
+    "version": "1.0.0",
+    "description": "Node.js Express backend for reconciling two pipe-separated files by primary key and generating difference reports in CSV and Excel formats.",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "Sasi",
+    "license": "MIT",
+    "dependencies": {
+        "archiver": "^7.0.1",
+        "axios": "^1.19.0",
+        "cors": "^2.8.5",
+        "csv-parse": "^5.6.0",
+        "exceljs": "^3.4.0",
+        "express": "^5.1.0",
+        "fast-csv": "^5.0.2",
+        "fs-extra": "^11.3.0",
+        "multer": "^1.4.5-lts.2",
+        "xlsx": "^0.18.5",
+        "xlsx-style": "^0.8.13"
+    },
+    "keywords": [
+        "file-comparison",
+        "reconciliation",
+        "express",
+        "csv",
+        "excel",
+        "backend",
+        "data-diff",
+        "pipe-separated"
+    ]
+}

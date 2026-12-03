@@ -1,0 +1,30 @@
+.upload-main-container {
+  margin-left: 1rem;
+}
+table {
+  width: 94%;
+  margin-top: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+th {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+td {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+.pause {
+  margin-right: 0.5rem;
+}
+tbody {
+  text-align: center;
+}
+
+table,
+th,
+td {
+  border: 2px solid white;
+  border-collapse: collapse;
+}
