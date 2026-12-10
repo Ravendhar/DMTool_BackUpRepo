@@ -1,6 +1,45 @@
 Failed to load resource: the server responded with a status of 405 (Method Not Allowed)   -   :3000/dmservicecontrol/verify/I.TEST3:1
 Failed to load resource: the server responded with a status of 404 (Not Found)      -     dataUploadTool:1 
 
-Request URL  -  http://172.28.113.16:3000/dmservicecontrol/verify/I.TEST3
+General:
+Request URL  -  http://xxx/dmservicecontrol/verify/I.TEST3
 Request method  -  POST
 Status code  -  405 Method Not Allowed
+Remote address  -  xxx
+Referrer policy  -  strict-origin-when-cross-origin
+
+Response headers:
+HTTP/1.1 405 Method Not Allowed
+X-Powered-By: Express
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 79
+ETag: W/"4f-5szt5aYdMAiDP0FyZHmhm5SVvdE"
+Date: Thu, 10 Dec 2026 10:46:50 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+POST /dmservicecontrol/verify/I.TEST3 HTTP/1.1
+Accept: */*
+Accept-Encoding: gzip, deflate
+Accept-Language: en-US,en;q=0.9
+Connection: keep-alive
+Content-Length: 30
+Content-Type: application/json
+Host: xxx
+Origin: xxx
+Referer: xxx
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0
+
+Response payload:
+{body: {noOfSessions: "10"}}
+body
+: 
+{noOfSessions: "10"}
+noOfSessions
+: 
+"10"
+
+Response:
+"<html><head><title>Error</title></head><body>Method Not Allowed</body></html>"
+
