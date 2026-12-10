@@ -1,2 +1,6 @@
 Failed to load resource: the server responded with a status of 405 (Method Not Allowed)   -   :3000/dmservicecontrol/verify/I.TEST3:1
 Failed to load resource: the server responded with a status of 404 (Not Found)      -     dataUploadTool:1 
+
+Request URL  -  http://172.28.113.16:3000/dmservicecontrol/verify/I.TEST3
+Request method  -  POST
+Status code  -  405 Method Not Allowed
