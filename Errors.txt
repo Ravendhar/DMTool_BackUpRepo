@@ -59,3 +59,5 @@ Response:
     }
 }
 
+Console:
+GET http://172.28.113.16/dm-recon-tool/dataUploadTool 404 (Not Found)
