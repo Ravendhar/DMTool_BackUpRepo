@@ -41,5 +41,21 @@ noOfSessions
 "10"
 
 Response:
-"<html><head><title>Error</title></head><body>Method Not Allowed</body></html>"
+{
+    "header": {
+        "audit": {
+            "requestParse_time": 3
+        },
+        "status": "failed"
+    },
+    "error": {
+        "type": "SYSTEM",
+        "errorDetails": [
+            {
+                "code": "TGVCP-012",
+                "message": "Invalid content type specified"
+            }
+        ]
+    }
+}
 
