@@ -1,10 +1,2 @@
-DataUploadTool-DBJD-AfI.js:66 
- POST http://172.28.113.16:3000/dmservicecontrol/verify/I.TEST1 405 (Method Not Allowed)
-Mo	@	DataUploadTool-DBJD-AfI.js:66
-Do	@	DataUploadTool-DBJD-AfI.js:66
-ld	@	index-CUMp87TR.js:49
-(anonymous)	@	index-CUMp87TR.js:49
-rr	@	index-CUMp87TR.js:49
-lc	@	index-CUMp87TR.js:49
-vc	@	index-CUMp87TR.js:50
-Bv	@	index-CUMp87TR.js:50
+Failed to load resource: the server responded with a status of 405 (Method Not Allowed)   -   :3000/dmservicecontrol/verify/I.TEST3:1
+Failed to load resource: the server responded with a status of 404 (Not Found)      -     dataUploadTool:1 
